@@ -1,15 +1,54 @@
-## Hi there 👋
+```text
+██╗  ██╗███████╗██╗     ██╗      ██████╗
+██║  ██║██╔════╝██║     ██║     ██╔═══██╗
+███████║█████╗  ██║     ██║     ██║   ██║
+██╔══██║██╔══╝  ██║     ██║     ██║   ██║
+██║  ██║███████╗███████╗███████╗╚██████╔╝
+╚═╝  ╚═╝╚══════╝╚══════╝╚══════╝ ╚═════╝
+```
 
-**muzamilbhutto31july-star/muzamilbhutto31july-star** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center"><img src="portrait.gif" width="600" alt="ASCII portrait"></p>
 
-Here are some ideas to get you started:
+```text
+┌──────────────────────────────────────┐
+│ ● ● ●   ~/about-me                   │
+├──────────────────────────────────────┤
+│ $ whoami                             │
+│ > YOUR_NAME, YOUR_ROLE               │
+│                                      │
+│ $ cat now.txt                        │
+│ > Building : PROJECT_OR_GOAL         │
+│ > Learning : SKILL_1, SKILL_2        │
+│ > Open to  : COLLABORATION           │
+└──────────────────────────────────────┘
+```
 
-- 🔭 I’m currently working on AI
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+## 🛠️ Tech Stack
 
+```text
+skills/
+├── languages/   Python, JavaScript
+├── web/         HTML, CSS, React
+└── tools/       Git, GitHub, VS Code
+```
+
+## 🚀 Projects
+
+```text
+projects/
+├── PROJECT_1 ── what it does
+├── PROJECT_2 ── what it does
+└── PROJECT_3 ── what it does
+```
+
+[PROJECT_1](https://github.com/YOUR_USERNAME/PROJECT_1) · [PROJECT_2](https://github.com/YOUR_USERNAME/PROJECT_2) · [PROJECT_3](https://github.com/YOUR_USERNAME/PROJECT_3)
+
+## 📫 Connect
+
+[LinkedIn](https://linkedin.com/in/YOUR_LINKEDIN) · [Email](mailto:YOUR_EMAIL)
+
+```text
+  /\_/\
+ ( o.o )   thanks for visiting!
+  > ^ <
+```
