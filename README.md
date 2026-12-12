@@ -1,3 +1,5 @@
+<p align="center"><img src="portrait(2).svg" width="600" alt="ASCII portrait"></p>
+
 ```text
 ██╗  ██╗███████╗██╗     ██╗      ██████╗
 ██║  ██║██╔════╝██║     ██║     ██╔═══██╗
